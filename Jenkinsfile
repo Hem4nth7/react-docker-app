@@ -19,7 +19,7 @@ pipeline {
         stage('Run Docker Container') {
             steps {
                 script {
-                    docker.image("my-react-app").run("-d -p 3000:80 --name react-app")
+                    docker.image("my-react-app").run("-d -p 80:80 --name react-app")
                 }
             }
         }
